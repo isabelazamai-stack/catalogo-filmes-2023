@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+span::before{
+    content: '#';
+}
+span::after{
+    content: '❤';
+}
+
+
+body{
+    padding: 40px 20px;
+    background-color: #f3f6fb;
+    color: #532810;
+    font-family: Helvetica, sans-serif;
+}
+
+.conteudo-principal{
+    width: min(100%, 900px); /*Abreviação das linhas abaixo */
+    margin: 0 auto;
+}
+
+
+.descricao{
+    margin: 0 0 24px; /*forma abreviada*/
+    color: #532810;
+    text-align: center;
+}
+
+.tabela-notas{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
+}
+
+.tabela-notas caption{
+    padding: 16px;
+    background-color: #ad7150;
+    color: #fff;
+    font-size: 1.35rem;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+.tabela-notas th, .tabela-notas td{
+    padding: 14px 16px;
+    border: 1px solid #2f0180;
+    text-align: center;
+}
+
+.tabela-notas thead th{
+    background-color: #fbf5dc;
+    color: #532810;
+    font-weight: bold;
+}
+
+/* seleciona o primeiro elemento filho que contenha o atributo colspan */
+.tabela-notas thead tr:first-child th[colspan] {
+    background-color: #fceaa5;
+}
+
+.tabela-notas tbody th{
+    background-color: #fcf7f7;
+    font-weight: normal;
+}
+
+.tabela-notas tbody tr:hover,
+.tabela-notas tbody th:hover {
+    background-color: #ededed;
+    cursor: crosshair;
+    color: #e28458;
+}
+
+.tabela-notas tfoot th, 
+.tabela-notas tfoot td{
+    background-color: #fff5c7;
+    color: #884f2e;
+    font-weight: bold;
+}
