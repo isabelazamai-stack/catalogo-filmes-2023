@@ -4,14 +4,6 @@
     padding: 0;
 }
 
-span::before{
-    content: '#';
-}
-span::after{
-    content: '❤';
-}
-
-
 body{
     padding: 40px 20px;
     background-color: #f3f6fb;
@@ -24,19 +16,19 @@ body{
     margin: 0 auto;
 }
 
-
 .descricao{
     margin: 0 0 24px; /*forma abreviada*/
     color: #532810;
     text-align: center;
 }
 
-.tabela-notas{
+.catalogo-filme{
     width: 100%;
     border-collapse: collapse;
     background-color: #ffffff;
     box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
 }
+
 
 .tabela-notas caption{
     padding: 16px;

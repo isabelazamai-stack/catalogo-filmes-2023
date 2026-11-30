@@ -11,11 +11,14 @@ Jasmin Savoy Brown (Mindy Meeks-Martin),
 
  Período em Cartaz: 2 meses
 
+
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/QOgdGhA9gos?si=CbzVOLAqlKYsU2to" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 --------------------------------------------------------------------------------------------------------------------------------------
 
 filme 02:
 cartaz: Velozes & Furiosos 10
-sinopse: Dom Toretto enfrenta seu maior desafio até agora: a corrida para salvar cor e fúria no volante.
+sinopse: Em Velozes e Furiosos 10, Dominic Toretto e sua família enfrentam Dante Reyes (Jason Momoa), filho do vilão derrotado no quinto filme da saga. Movido por vingança, Dante coloca em prática um plano para separar a equipe e destruir tudo o que Dom ama, incluindo seu próprio filho.
 
 data lançamento: 18/05/2023
 
@@ -25,6 +28,9 @@ Michelle Rodriguez (Letty Ortiz),
 John Cena (Jakob Toretto).
 
 Período em Cartaz: Cerca de 7 semanas
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/a1w9x5U88jU?si=jiv6sh1dCM1AZLQT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 
@@ -54,4 +60,21 @@ Jeff Morales (voice)
 Período em Cartaz: Cerca de 9 a 10 semanas
 
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/LZBlXkDvhh4?si=FNBAXIyWlNrnXFyD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 ----------------------------------------------------------------------------------------------------------------------
+
+
+lançamento:
+
+cartaz: Vingadores: Doutor Destino 
+sinopse: Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.
+data lançamento: 16/12/2026 
+atores: Robert Downey Jr. (Victor Von Doom / Doutor Destino)
+Chris Evans (Steve Rogers)
+Chris Hemsworth (Thor)
+Pedro Pascal (Reed Richards / Senhor Fantástico)
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0?si=qcTHo5cfwHX0n_kI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
