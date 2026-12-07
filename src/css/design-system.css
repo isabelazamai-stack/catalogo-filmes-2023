@@ -14,14 +14,13 @@
   --color-text-main: #6d4b2c;
   --color-text-inverse: #ffffff;
 
-  /* Tipografia */
+
   --font-family-base: Helvetica, sans-serif;
   --font-family-heading: 'Arial Narrow', sans-serif;
 
   --font-size-heading: 20px;
   --font-size-caption: 1.35rem;
 
-  /* Espaçamentos e Dimensões */
   --spacing-sm: 10px;
   --spacing-md: 16px;
   --spacing-lg: 24px;
@@ -30,7 +29,7 @@
   --height-header: 110px;
   --height-table-row: 100px;
 
-  /* Larguras Específicas */
+  /* Larguras*/
   --width-cartaz: 100px;
   --width-data: 105px;
   --width-sinopse: 350px;
