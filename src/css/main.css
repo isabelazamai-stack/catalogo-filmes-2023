@@ -62,13 +62,14 @@ body{
 .table-alunos th{
     border: 1px solid;
     color: rgb(0, 0, 0);
-    background-color: #fdfaeb;
 }
 
 
 .table-alunos__title th{
     height: 100px;
     background: #ffecc4 ;
+    border-collapse: collapse;
+    border: 1px solid ;
     color: #000000;
 }
 
