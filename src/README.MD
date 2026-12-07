@@ -85,5 +85,5 @@ Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando 
 Estou em busca de oportunidades para aplicar e expandir meus conhecimentos em desenvolvimento web. Vamos conversar!
 
 * **LinkedIn:** [Seu Nome](https://linkedin.com)
-* **GitHub:** [@seu-usuario](https://github.com)
-* **E-mail:** seu.email@exemplo.com
+* **GitHub:** [isabelazamai-stack](https://github.com/isabelazamai-stack)
+* **E-mail:** isabela.zamai@edu.senai.br
