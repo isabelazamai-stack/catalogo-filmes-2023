@@ -11,34 +11,60 @@ body{
     font-family: Helvetica, sans-serif;
 }
 
-.conteudo-principal{
-    width: min(100%, 900px); /*Abreviação das linhas abaixo */
-    margin: 0 auto;
-}
-
-.descricao{
+.main-content{
+    height: 100vh;
     margin: 0 0 24px; /*forma abreviada*/
-    color: #532810;
+    color: #6d4b2c;
     text-align: center;
 }
 
-.catalogo-filme{
-    width: 100%;
-    border-collapse: collapse;
-    background-color: #ffffff;
-    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
+.header-title{
+    background-color: #fff8e0;
+    color: #000000;
+    text-align: center;
+    font-family: 'Arial Narrow', sans-serif;
+    font-size: 20px
 }
 
+.header-title p{
+    background-color: #ffe8b7;
+}
 
-.tabela-filmes caption{
+.table-alunos {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid rgb(0, 0, 0);
+    color: #000000;
+    background-color: rgb(240, 240, 240);
+}
+
+.table-alunos caption{
     padding: 16px;
     background-color: #ad7150;
     color: #fff;
     font-size: 1.35rem;
     font-weight: bold;
     text-align: center;
-
 }
+
+.table-alunos th{
+    border: 1px solid;
+    color: rgb(0, 0, 0);
+    background-color: #fdfaeb;
+}
+
+.table-alunos__title th{
+    height: 100px;
+    background: #ffecc4 ;
+    color: #000000;
+}
+
+/* .catalogo-filme{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
+} */
 
 .tabela-filmes td{
     padding: 14px 16px;
@@ -62,11 +88,4 @@ body{
     background-color: #ededed;
     cursor: crosshair;
     color: #e28458;
-}
-
-.tabela-filmes tfoot th, 
-.tabela-filmes tfoot td{
-    background-color: #fff5c7;
-    color: #884f2e;
-    font-weight: bold;
 }
