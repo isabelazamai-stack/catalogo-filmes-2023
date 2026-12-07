@@ -1,0 +1,42 @@
+:root {
+  /* Paleta de Cores - Fundos */
+  --color-bg-body: #f3f6fb;
+  --color-bg-header: #fff8e0;
+  --color-bg-table: rgb(240, 240, 240);
+  --color-bg-caption: #ad7150;
+  --color-bg-th: #ffecc4;
+  --color-bg-td-filmes: #fffcdd;
+  --color-bg-td-lancamento: #ddf5ff;
+
+  /* Paleta de Cores - Textos */
+  --color-text-primary: #000000;
+  --color-text-body: #532810;
+  --color-text-main: #6d4b2c;
+  --color-text-inverse: #ffffff;
+
+  /* Tipografia */
+  --font-family-base: Helvetica, sans-serif;
+  --font-family-heading: 'Arial Narrow', sans-serif;
+
+  --font-size-heading: 20px;
+  --font-size-caption: 1.35rem;
+
+  /* Espaçamentos e Dimensões */
+  --spacing-sm: 10px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-main-padding: 80px 120px;
+
+  --height-header: 110px;
+  --height-table-row: 100px;
+
+  /* Larguras Específicas */
+  --width-cartaz: 100px;
+  --width-data: 105px;
+  --width-sinopse: 350px;
+  --height-sinopse: 305px;
+
+  /* Bordas */
+  --border-thin: 1px solid var(--color-text-primary);
+  --border-thick: 2px solid var(--color-text-primary);
+}
