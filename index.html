@@ -12,19 +12,19 @@
 <body>
 
     <!-- Cabeçalho -->
-    <header>
+    <header class="header-title">
         <h1>Catálogo Filmes 2023</h1>
         <p>Acompanhamento das avaliações por disciplina</p>
     </header>
 
     <!-- conteudo principal -->
-    <main>
+    <main class="main-content">
 
-        <table>
+        <table class="table-alunos">
             <caption>Filmes em Destaque</caption>
 
             <thead>
-                <tr>
+                <tr clas="table-alunos__title">
                     <th scope="col" rowspan="2">Cartaz</th>
                     <th scope="col" rowspan="2">Sinopse</th>
                     <th scope="col" rowspan="2">Trailer</th>
@@ -81,11 +81,26 @@
             </tfoot>
         </table>
 
+        <h2 class="title_lancamento">Filme Lançamento</h2>
+
+        <table class="table-lancamento">
+            <tr>
+                    <td><img src="./src/img/vingadores.jpeg" width="200"></td>
+                    <td>Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.</td>
+                     <td><iframe width="300" height="150" src="https://www.youtube.com/embed/OCvR-nay2K0?si=qcTHo5cfwHX0n_kI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+                    <td>16/12/2026</td>
+                    <td> Robert Downey Jr. / Doutor Destino
+                        Chris Evans /Steve Rogers
+                        Chris Hemsworth /Thor
+                        Pedro Pascal / Senhor Fantástico</td>
+                    <td>Ainda não lançado</td>
+                    <td><audio src="./src/audio/vingadores.mp3" controls></audio></td>
+                </tr>
+        </table>
     </main>
 
     <!-- rodapé -->
     <footer>
-        
     </footer>
 
 </body>

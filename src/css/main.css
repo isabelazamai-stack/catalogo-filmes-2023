@@ -5,7 +5,7 @@
 }
 
 body{
-    padding: 40px 20px;
+    
     background-color: #f3f6fb;
     color: #532810;
     font-family: Helvetica, sans-serif;
@@ -13,22 +13,27 @@ body{
 
 .main-content{
     height: 100vh;
-    margin: 0 0 24px; /*forma abreviada*/
+    margin: 0 0 24px;
     color: #6d4b2c;
     text-align: center;
+    padding: 10px;
+    padding: 80px 120px;
 }
 
 .header-title{
     background-color: #fff8e0;
     color: #000000;
-    text-align: center;
     font-family: 'Arial Narrow', sans-serif;
-    font-size: 20px
+    font-size: 20px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 110px;
 }
 
-.header-title p{
-    background-color: #ffe8b7;
-}
+
 
 .table-alunos {
     width: 100%;
@@ -36,6 +41,7 @@ body{
     border: 2px solid rgb(0, 0, 0);
     color: #000000;
     background-color: rgb(240, 240, 240);
+    
 }
 
 .table-alunos caption{
@@ -47,11 +53,18 @@ body{
     text-align: center;
 }
 
+.table-alunos td{
+    border: 1px solid;
+    background: #fffcdd;
+}
+
+
 .table-alunos th{
     border: 1px solid;
     color: rgb(0, 0, 0);
     background-color: #fdfaeb;
 }
+
 
 .table-alunos__title th{
     height: 100px;
@@ -59,33 +72,36 @@ body{
     color: #000000;
 }
 
-/* .catalogo-filme{
+.title_lancamento{
+    color: #000000;
+    font-family: 'Arial Narrow', sans-serif;
+    font-size: 20px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 110px;
+}
+
+.table-lancamento{
     width: 100%;
     border-collapse: collapse;
-    background-color: #ffffff;
-    box-shadow: 0 4px 14px rgba(25, 55, 95, 0.10);
-} */
-
-.tabela-filmes td{
-    padding: 14px 16px;
-    border: 1px solid #2f0180;
-    text-align: center;
+    border: 2px solid rgb(0, 0, 0);
+    color: #000000;
+    background-color: rgb(240, 240, 240);
 }
 
-.tabela-filmes thead th{
-    background-color: #fbf5dc;
-    color: #532810;
-    font-weight: bold;
+.table-lancamento td{
+    border: 1px solid;
+    background: #fffcdd;
+    
 }
 
-.tabela-filmes tbody th{
-    background-color: #fcf7f7;
-    font-weight: normal;
+.table-lancamento tr{
+    height: 100px;
+    background: #ffecc4 ;
+    color: #000000;
 }
 
-.tabela-filmes tbody tr:hover,
-.tabela-filmes tbody th:hover {
-    background-color: #ededed;
-    cursor: crosshair;
-    color: #e28458;
-}
+
