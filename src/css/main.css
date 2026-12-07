@@ -35,7 +35,7 @@ body{
 
 
 
-.table-alunos {
+.table-filmes {
     width: 100%;
     border-collapse: collapse;
     border: 2px solid rgb(0, 0, 0);
@@ -44,7 +44,7 @@ body{
     
 }
 
-.table-alunos caption{
+.table-filmes caption{
     padding: 16px;
     background-color: #ad7150;
     color: #fff;
@@ -53,19 +53,19 @@ body{
     text-align: center;
 }
 
-.table-alunos td{
+.table-filmes td{
     border: 1px solid;
     background: #fffcdd;
 }
 
 
-.table-alunos th{
+.table-filmes th{
     border: 1px solid;
     color: rgb(0, 0, 0);
 }
 
 
-.table-alunos__title th{
+.table-filmes__title th{
     height: 100px;
     background: #ffecc4 ;
     border-collapse: collapse;
